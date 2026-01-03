@@ -700,3 +700,6 @@ const tail = {
         });
     }
 };
+
+export default tail;
+
