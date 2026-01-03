@@ -1,0 +1,8 @@
+# Dependencies
+node_modules/
+
+# Build output
+*.min.js.map
+
+# OS files
+.DS_Store

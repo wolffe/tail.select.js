@@ -26,13 +26,13 @@ The **tail.select** script is back, rewritten in vanilla JavaScript and ready to
 
 ## Features
 
--   **Beautiful**. 2 different designs (light and dark)
--   **Extensive**.
-    -   Search bar to find options quickly...
-    -   All / None optgroup selection buttons...
--   **Translatable**.
--   **Zero dependencies**. And written in vanilla JavaScript...
--   **Free to use**. Because it's MIT licensed <3
+- **Beautiful**. 2 different designs (light and dark)
+- **Extensive**.
+  - Search bar to find options quickly...
+  - All / None optgroup selection buttons...
+- **Translatable**.
+- **Zero dependencies**. And written in vanilla JavaScript...
+- **Free to use**. Because it's MIT licensed <3
 
 ## Install & Embed
 
@@ -51,6 +51,23 @@ yarn add tail.select.js --save
 
 ```markup
 bower install tail.select.js --save
+```
+
+### ES6 Module Usage
+
+The library supports ES6 modules and can be imported directly:
+
+```js
+// Import the library
+import tail from 'tail.select.js/js/tail.select.js';
+
+// Initialize tail.select on elements
+tail.select('.tail-select', {
+  placeholder: 'Select options...',
+  theme: 'light',
+  buttonAll: true,
+  buttonNone: true,
+});
 ```
 
 ### Using a CDN
